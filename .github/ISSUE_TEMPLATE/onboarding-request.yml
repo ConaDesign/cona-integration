@@ -1,0 +1,25 @@
+name: Onboarding request
+description: Put your property's floorplans in 3D — the URL is the entire submission.
+title: "Onboard: <property name>"
+labels: [onboarding]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Floorplans page URL
+      description: The public page listing your property's floorplans.
+      placeholder: https://yourcompany.com/property/your-property/floorplans/
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact email
+      placeholder: you@yourcompany.com
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (optional)
+      description: Multiple properties, launch timing, questions.
